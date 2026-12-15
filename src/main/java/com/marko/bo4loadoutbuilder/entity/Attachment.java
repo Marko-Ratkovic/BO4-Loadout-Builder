@@ -1,6 +1,7 @@
 package com.marko.bo4loadoutbuilder.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.*;
@@ -24,6 +25,11 @@ public class Attachment {
     // optics can only go in the OPTIC slot
     @Column(nullable = false)
     private Boolean optic = false;
+
+    // most attachments cost 1, some cost 2
+    @Min(1)
+    @Column(nullable = false, columnDefinition = "integer default 1")
+    private Integer cost = 1;
 
     @Size(max = 2000)
     @Column(length = 2000)
