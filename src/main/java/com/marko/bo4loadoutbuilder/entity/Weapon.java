@@ -7,6 +7,8 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 
+import java.util.*;
+
 @Entity
 @Table(name = "weapons")
 @Getter
@@ -32,6 +34,12 @@ public class Weapon {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "operator_mod_id")
     private Attachment operatorMod;
+
+    @ManyToMany
+    @JoinTable(name = "weapon_attachments",
+            joinColumns = @JoinColumn(name = "weapon_id"),
+            inverseJoinColumns = @JoinColumn(name = "attachment_id"))
+    private Set<Attachment> availableAttachments = new HashSet<>();
 
     @Size(max = 2000)
     @Column(length = 2000)
