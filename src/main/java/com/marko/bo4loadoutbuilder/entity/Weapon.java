@@ -28,6 +28,11 @@ public class Weapon {
     @Column(nullable = false, length = 30)
     private WeaponCategory category;
 
+    // null = this weapon has no operator mod
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "operator_mod_id")
+    private Attachment operatorMod;
+
     @Size(max = 2000)
     @Column(length = 2000)
     private String description;

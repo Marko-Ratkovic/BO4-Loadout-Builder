@@ -1,8 +1,11 @@
 package com.marko.bo4loadoutbuilder.entity;
 
+import com.marko.bo4loadoutbuilder.enums.AttachmentType;
+
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 
@@ -22,9 +25,10 @@ public class Attachment {
     @Column(nullable = false, unique = true, length = 100)
     private String name;
 
-    // optics can only go in the OPTIC slot
-    @Column(nullable = false)
-    private Boolean optic = false;
+    @NotNull
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false, length = 20)
+    private AttachmentType type = AttachmentType.ATTACHMENT;
 
     // most attachments cost 1, some cost 2
     @Min(1)
