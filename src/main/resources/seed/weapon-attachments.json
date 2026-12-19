@@ -1,0 +1,56 @@
+{
+  "ICR-7": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","Threat Detector","NVIR","Grip","Grip II","Quickdraw","FMJ","Laser Sight","Long Barrel"], "operatorMod": null },
+  "Rampart 17": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","Threat Detector","High Caliber","High Caliber II","FMJ","FMJ II","Long Barrel","Fast Mags","Grip"], "operatorMod": null },
+  "KN-57": { "pool": ["Reflex","Recon","Holographic","ELO","Hybrid Mags","Quickdraw","Laser Sight","Grip","Stock","Extended Mags","Rapid Fire","Suppressor"], "operatorMod": null },
+  "VAPR-XKG": { "pool": ["Reflex","Recon","ELO","NVIR","Suppressor","Long Barrel","Stock","Stock II","Fast Mags","Rapid Fire","High Caliber"], "operatorMod": "Bayonet" },
+  "Maddox RFB": { "pool": ["Reflex","Holographic","Dual Zoom","ELO","Laser Sight","Laser Sight II","Fast Mags","Fast Mags II","Quickdraw","Quickdraw II","Stock"], "operatorMod": "Echo Fire" },
+  "Grav": { "pool": ["Reflex","Recon","NVIR","Grip","Grip II","Long Barrel","FMJ","Extended Mags","Stock","Suppressor","Laser Sight","Quickdraw"], "operatorMod": null },
+  "SWAT RFT": { "pool": ["Reflex","Holographic","NVIR","Threat Detector","Quickdraw","Fast Mags","FMJ","Long Barrel","Stock","Extended Mags","High Caliber","Suppressor"], "operatorMod": null },
+  "Peacekeeper": { "pool": ["Reflex","Threat Detector","NVIR","ELO","Stock","Stock II","Quickdraw","Quickdraw II","Grip","Suppressor","Rapid Fire","Hybrid Mags"], "operatorMod": null },
+  "AN-94": { "pool": ["Reflex","Dual Zoom","Threat Detector","NVIR","Grip","Stock","Hybrid Mags","Long Barrel","Laser Sight","Quickdraw","High Caliber","Suppressor"], "operatorMod": null },
+  "DoubleCross": { "pool": ["Reflex","Holographic","Threat Detector","Extended Mags","Extended Mags II","Laser Sight","Laser Sight II","High Caliber","FMJ","Long Barrel","Grip","Stock"], "operatorMod": null },
+
+  "MX9": { "pool": ["Reflex","Holographic","ELO","NVIR","Suppressor","Hybrid Mags","Long Barrel","FMJ","Laser Sight","Stock","Rapid Fire","High Caliber"], "operatorMod": null },
+  "GKS": { "pool": ["Reflex","Recon","Dual Zoom","NVIR","Grip","Grip II","Quickdraw","Long Barrel","Long Barrel II","Extended Mags","Suppressor"], "operatorMod": "Quad Shot" },
+  "Spitfire": { "pool": ["Reflex","Dual Zoom","Holographic","ELO","Laser Sight","Laser Sight II","Extended Mags","Fast Mags","FMJ","Quickdraw","Stock"], "operatorMod": "Wild Fire" },
+  "Cordite": { "pool": ["Reflex","Threat Detector","Holographic","ELO","Extended Mags","Laser Sight","FMJ","FMJ II","Long Barrel","Grip","Rapid Fire"], "operatorMod": "Belt-Feed" },
+  "Saug 9mm": { "pool": ["Reflex","Holographic","Threat Detector","ELO","Stock","Stock II","Fast Mags","Fast Mags II","Quickdraw","Grip","Suppressor"], "operatorMod": "Dual Wield" },
+  "Daemon 3XB": { "pool": ["Reflex","ELO","Holographic","Compact Scope","High Caliber","High Caliber II","Steady Grip","Fast Mags","Rapid Fire","Laser Sight","Hybrid Mags","Suppressor"], "operatorMod": null },
+  "Switchblade X9": { "pool": ["Reflex","ELO","Quickdraw","Quickdraw II","Rapid Fire","Rapid Fire II","Stabilizer","Stock","Hybrid Mags","Grip","Laser Sight","FMJ"], "operatorMod": null },
+  "VMP": { "pool": ["Reflex","ELO","Holographic","NVIR","Laser Sight","Stock","Fast Mags","Long Barrel","Grip","Quickdraw","Extended Mags","Suppressor"], "operatorMod": null },
+  "MicroMG 9mm": { "pool": ["Reflex","Holographic","ELO","Extended Mags","Extended Mags II","Laser Sight","Laser Sight II","FMJ","FMJ II","Steady Grip","Rapid Fire","Grip"], "operatorMod": null },
+
+  "Auger DMR": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","Threat Detector","NVIR","High Caliber","High Caliber II","FMJ","FMJ II","Long Barrel","Laser Sight","Fast Mags"], "operatorMod": "Double Tap" },
+  "ABR 223": { "pool": ["Reflex","Recon","Holographic","ELO","NVIR","Laser Sight","Laser Sight II","Quickdraw","Stock","Stock II","Extended Mags","Grip","Suppressor"], "operatorMod": "Repeater" },
+  "SwordFish": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","Threat Detector","NVIR","Quickdraw","Quickdraw II","Suppressor","FMJ","Long Barrel","Hybrid Mags","High Caliber"], "operatorMod": "Penta Burst" },
+  "S6 Stingray": { "pool": ["Reflex","Holographic","Dual Zoom","Threat Detector","NVIR","Stock","Suppressor","Long Barrel","Hybrid Mags","Quickdraw","Grip","Laser Sight","Rapid Fire"], "operatorMod": "Impact Blast" },
+  "M16": { "pool": ["Reflex","Recon","Holographic","NVIR","High Caliber","High Caliber II","Grip","Grip II","Extended Mags","Stock","Suppressor","Fast Mags","Quickdraw","FMJ"], "operatorMod": null },
+
+  "Titan": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","Threat Detector","NVIR","Extended Mags","Extended Mags II","FMJ","FMJ II","Quickdraw","Stock"], "operatorMod": "Oppressor" },
+  "Hades": { "pool": ["Reflex","Dual Zoom","Holographic","Threat Detector","ELO","Laser Sight","Laser Sight II","Steady Grip","FMJ","Hybrid Mags","Suppressor","Rapid Fire"], "operatorMod": "Cross Bar" },
+  "VKM 750": { "pool": ["Reflex","Recon","Holographic","Dual Zoom","NVIR","High Caliber","High Caliber II","Grip","Extended Mags","Fast Mags","Quickdraw","Rapid Fire"], "operatorMod": "Fat Barrel" },
+  "Tigershark": { "pool": ["Reflex","ELO","Holographic","Threat Detector","Stock","Stock II","Laser Sight","FMJ","Fast Mags","Grip","High Caliber","Suppressor"], "operatorMod": "Burst Rush" },
+
+  "Paladin HB50": { "pool": ["Recon","Dual Zoom","Threat Detector","Holographic","Iron Sights","NVIR","High Caliber","High Caliber II","FMJ","FMJ II","Stabilizer","Stabilizer II","Sight Loader"], "operatorMod": null },
+  "Outlaw": { "pool": ["Recon","Iron Sights","Threat Detector","Reflex","Rapid Fire","Suppressor","High Caliber","Stock","Quickdraw","Grip","Stabilizer","Hybrid Mags"], "operatorMod": "Bolt Cylinder" },
+  "SDM": { "pool": ["Recon","Holographic","Threat Detector","Iron Sights","NVIR","Grip","Grip II","Extended Mags","Extended Mags II","FMJ","High Caliber","Stabilizer","Laser Sight"], "operatorMod": null },
+  "Koshka": { "pool": ["Recon","Iron Sights","ELO","NVIR","Quickdraw","Quickdraw II","Laser Sight","Laser Sight II","Fast Mags","FMJ","Stock","High Caliber"], "operatorMod": "Strelok" },
+  "Vendetta": { "pool": ["Dual Zoom","Holographic","Iron Sights","NVIR","Stock","Stock II","Sight Loader","Quickdraw","Grip","Extended Mags","FMJ","Suppressor"], "operatorMod": "Bipod" },
+  "Locus": { "pool": ["Recon","Iron Sights","ELO","Threat Detector","Reflex","NVIR","Fast Mags","FMJ","Stock","Stabilizer","Extended Mags","Rapid Fire","Suppressor"], "operatorMod": null },
+  "Havelina AA50": { "pool": ["Holographic","Iron Sights","Dual Zoom","Recon","Threat Detector","High Caliber","High Caliber II","Grip","Extended Mags","FMJ","Stabilizer","Speed Loader","Stock"], "operatorMod": null },
+
+  "Strife": { "pool": ["Reflex","Suppressor","FMJ","FMJ II","Long Barrel","Quickdraw","Laser Sight","Extended Mags"], "operatorMod": "Stiletto Knife" },
+  "RK 7 Garrison": { "pool": ["Reflex","ELO","Extended Mags","Extended Mags II","Laser Sight","Laser Sight II","Grip","Rapid Fire","Suppressor"], "operatorMod": null },
+  "Mozu": { "pool": ["Compact Scope","High Caliber","Long Barrel","Long Barrel II","Speed Loader","Stabilizer","Stock","Quickdraw"], "operatorMod": "Skull Splitter" },
+  "KAP 45": { "pool": ["Reflex","Rapid Fire","Rapid Fire II","Fast Mags","FMJ","Grip","Hybrid Mags","High Caliber","Stock"], "operatorMod": null },
+
+  "MOG 12": { "pool": ["ELO","Long Barrel","Barrel Choke","Fast Mags","Speed Loader (MOG 12)","Rapid Fire","Stock","Quickdraw"], "operatorMod": "Dragon Breath" },
+  "SG12": { "pool": ["Reflex","Extended Mags","Extended Mags II","Laser Sight","Laser Sight II","Steady Grip","Max Load","Long Barrel"], "operatorMod": "Strobe Light" },
+  "Rampage": { "pool": ["Reflex","Stock","Stock II","Quickdraw","Quickdraw II","Grip","Grip II","Hybrid Mags","Max Load"], "operatorMod": null },
+  "Argus": { "pool": ["Reflex","ELO","Quickdraw","Long Barrel","Fast Mags","Rapid Fire","Stock","Suppressor","Extended Mags"], "operatorMod": null },
+
+  "Hellion Salvo": { "pool": ["Fast Lock","Rocket Cache","Fast Loader","High Explosive"], "operatorMod": null },
+
+  "Ballistic Knife": { "pool": ["Extra Blades","Fast Reload","Gas Powered"], "operatorMod": "Dual Wield" },
+  "Reaver C86": { "pool": ["Compact Scope","Stock","Extended Mags","Titanium Bolt"], "operatorMod": null }
+}

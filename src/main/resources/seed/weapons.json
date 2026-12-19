@@ -1,0 +1,12 @@
+{
+  "ASSAULT_RIFLE": ["ICR-7", "Rampart 17", "KN-57", "VAPR-XKG", "Maddox RFB", "Grav", "SWAT RFT", "Peacekeeper", "AN-94", "DoubleCross"],
+  "SMG": ["MX9", "GKS", "Spitfire", "Cordite", "Saug 9mm", "Daemon 3XB", "Switchblade X9", "VMP", "MicroMG 9mm"],
+  "TACTICAL_RIFLE": ["Auger DMR", "ABR 223", "SwordFish", "S6 Stingray", "M16"],
+  "LMG": ["Titan", "Hades", "VKM 750", "Tigershark"],
+  "SNIPER_RIFLE": ["Paladin HB50", "Outlaw", "SDM", "Koshka", "Vendetta", "Locus", "Havelina AA50"],
+  "PISTOL": ["Strife", "RK 7 Garrison", "Mozu", "KAP 45"],
+  "SHOTGUN": ["MOG 12", "SG12", "Rampage", "Argus"],
+  "LAUNCHER": ["Hellion Salvo"],
+  "MELEE": ["Combat Knife", "Secret Santa", "Slay Bell", "Cha-Ching", "Home Wrecker", "Nifo'oti", "Rising Tide", "Backhander", "Full Stop", "Series 6 Outrider", "Eye of Apophis"],
+  "SPECIAL": ["Ballistic Knife", "Reaver C86"]
+}
