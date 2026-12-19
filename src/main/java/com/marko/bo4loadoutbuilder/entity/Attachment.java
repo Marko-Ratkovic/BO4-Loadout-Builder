@@ -35,6 +35,11 @@ public class Attachment {
     @Column(nullable = false, columnDefinition = "integer default 1")
     private Integer cost = 1;
 
+    // the "II" upgrades need this attachment equipped first
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "requires_id")
+    private Attachment requires;
+
     @Size(max = 2000)
     @Column(length = 2000)
     private String description;
