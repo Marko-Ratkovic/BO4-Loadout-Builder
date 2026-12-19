@@ -1,0 +1,35 @@
+{
+  "OPTIC": [
+    "Iron Sights", "ELO", "Reflex", "Holographic", "Threat Detector",
+    "Compact Scope", "Recon", "NVIR", "Dual Zoom", "Fast Lock"
+  ],
+  "ATTACHMENT": [
+    "Fast Mags", "Fast Loader", "Speed Loader", "Fast Reload",
+    "Extended Mags", "Extra Blades", "Sight Loader", "Hybrid Mags",
+    "Long Barrel", "Laser Sight", "Stabilizer", "Grip", "Steady Grip",
+    "Quickdraw", "Stock", "FMJ", "High Caliber", "Max Load", "Rapid Fire",
+    "Suppressor", "High Explosive", "Rocket Cache", "Gas Powered", "Titanium Bolt"
+  ],
+  "OPERATOR_MOD": [
+    "Bolt Cylinder", "Double Tap", "Quad Shot", "Penta Burst", "Burst Rush",
+    "Repeater", "Echo Fire", "Wild Fire", "Belt-Feed", "Bipod",
+    "Skull Splitter", "Dragon Breath", "Fat Barrel", "Impact Blast",
+    "Dual Wield", "Cross Bar", "Strelok", "Strobe Light", "Oppressor",
+    "Bayonet", "Stiletto Knife"
+  ],
+  "UPGRADES": {
+    "Fast Mags II": "Fast Mags",
+    "Extended Mags II": "Extended Mags",
+    "Long Barrel II": "Long Barrel",
+    "Barrel Choke": "Long Barrel",
+    "Laser Sight II": "Laser Sight",
+    "Stabilizer II": "Stabilizer",
+    "Grip II": "Grip",
+    "Quickdraw II": "Quickdraw",
+    "Stock II": "Stock",
+    "FMJ II": "FMJ",
+    "High Caliber II": "High Caliber",
+    "Rapid Fire II": "Rapid Fire",
+    "Speed Loader (MOG 12)": "Fast Mags"
+  }
+}
