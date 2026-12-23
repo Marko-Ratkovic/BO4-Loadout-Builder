@@ -1,8 +1,7 @@
 package com.marko.bo4loadoutbuilder.entity;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.*;
 import lombok.*;
 
 @Entity
@@ -20,6 +19,11 @@ public class Equipment {
     @Size(max = 100)
     @Column(nullable = false, unique = true, length = 100)
     private String name;
+
+    @Min(1)
+    @Max(2)
+    @Column(nullable = false, columnDefinition = "integer default 1")
+    private Integer maxQuantity = 1;     // 2 for items you can take twice
 
     @Size(max = 2000)
     @Column(length = 2000)
