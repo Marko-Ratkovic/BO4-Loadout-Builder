@@ -2,8 +2,7 @@ package com.marko.bo4loadoutbuilder.entity;
 
 import jakarta.persistence.*;
 import jakarta.persistence.CascadeType;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.*;
 import lombok.*;
 import org.hibernate.annotations.*;
 
@@ -55,6 +54,11 @@ public class Loadout {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "equipment_id")
     private Equipment equipment;
+
+    @Min(1)
+    @Max(2)
+    @Column(nullable = false, columnDefinition = "integer default 1")
+    private Integer equipmentQuantity = 1;     // the second copy costs 1 more pick
 
     @ManyToMany
     @JoinTable(name = "loadout_perks",
