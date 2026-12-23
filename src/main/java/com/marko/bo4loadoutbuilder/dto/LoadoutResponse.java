@@ -10,6 +10,7 @@ public record LoadoutResponse(
         Long id, String name, String description, Boolean featured, String ownerUsername,
         WeaponSetup primary, WeaponSetup secondary,
         GearResponse gear, EquipmentResponse equipment, boolean specialIssue,
+        int equipmentQuantity,
         List<PerkResponse> perks, List<WildcardResponse> wildcards,
         int totalPicks, LocalDate createdAt) {
 
@@ -21,6 +22,7 @@ public record LoadoutResponse(
                 l.getGear() == null ? null : GearResponse.from(l.getGear()),
                 l.getEquipment() == null ? null : EquipmentResponse.from(l.getEquipment()),
                 l.isSpecialIssue(),
+                l.getEquipmentQuantity(),
                 l.getPerks().stream()
                         .sorted(Comparator.comparing(Perk::getSlot).thenComparing(Perk::getName))
                         .map(PerkResponse::from).toList(),
