@@ -16,15 +16,18 @@ public class LoadoutService {
     private final UserAccountRepository userAccountRepository;
     private final WeaponService weaponService;
     private final CatalogService catalogService;
+    private final LoadoutValidator validator;
 
     public LoadoutService(LoadoutRepository loadoutRepository,
                           UserAccountRepository userAccountRepository,
                           WeaponService weaponService,
-                          CatalogService catalogService) {
+                          CatalogService catalogService,
+                          LoadoutValidator validator) {
         this.loadoutRepository = loadoutRepository;
         this.userAccountRepository = userAccountRepository;
         this.weaponService = weaponService;
         this.catalogService = catalogService;
+        this.validator = validator;
     }
 
     @Transactional(readOnly = true)
@@ -50,6 +53,7 @@ public class LoadoutService {
         Loadout loadout = new Loadout();
         loadout.setOwner(owner);
         apply(loadout, request);
+        validator.validate(loadout);
         return toResponse(loadoutRepository.save(loadout));
     }
 
@@ -63,6 +67,7 @@ public class LoadoutService {
         loadoutRepository.flush();
 
         apply(loadout, request);
+        validator.validate(loadout);
         return toResponse(loadoutRepository.save(loadout));
     }
 
@@ -114,6 +119,6 @@ public class LoadoutService {
     }
 
     private LoadoutResponse toResponse(Loadout loadout) {
-        return LoadoutResponse.from(loadout, 0);     // the real pick count arrives with #11
+        return LoadoutResponse.from(loadout, validator.countPicks(loadout));
     }
 }
